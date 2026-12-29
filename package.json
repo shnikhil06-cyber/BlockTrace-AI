@@ -1,0 +1,15 @@
+{
+  "name": "blocktrace-ai",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "pnpm --filter @blocktrace/server build && pnpm --filter @blocktrace/client build",
+    "generate-data": ".venv/bin/python engine/generate_datasets.py",
+    "test": ".venv/bin/pytest engine/tests -v"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
